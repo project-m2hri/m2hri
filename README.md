@@ -207,5 +207,27 @@ python ma_server.py --no-memory
 | --- | --- | --- |
 | **ma_server** | `config/agent_config.json` | `--config`, `--agent ROBOT`, `--listen`, `--no-memory`, `--zmq-port`, `--zmq-host`, `--robot-ip` |
 | **ma_clients** | `config/agent_config.json` | `--config`, `--agent`, `--multi`, `--slot N`, `--connection text`, `--robot-ip`, `--port` |
-, `--robot-ip` |
-| **ma_clients** | `config/agent_config.json` | `--config`, `--agent`, `--multi`, `--slot N`, `--connection text`, `--robot-ip`, `--port` |
+
+---
+
+## Citation
+If you use this codebase in your research, please cite the following papers:
+
+```bibtex
+@INPROCEEDINGS{11714798,
+  author={Hasan, Shaid and Lee, Breenice and Sarker, Sujan and Iqbal, Tariq},
+  booktitle={2026 IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN)},
+  title={M2HRI: An LLM-Driven Multimodal Multi-Agent Framework for Personalized Human-Robot Interaction},
+  year={2026},
+  volume={},
+  number={},
+  pages={213-220}
+}
+
+@article{hasan2026multimodal,
+  title={A Multimodal Framework for Human-Multi-Agent Interaction},
+  author={Hasan, Shaid and Lee, Breenice and Sarker, Sujan and Iqbal, Tariq},
+  journal={ACM/IEEE International Conference on Human-Robot Interaction (HRI), Multi-Agentic Systems in HRI Workshop},
+  year={2026}
+}
+```
